@@ -7,3 +7,9 @@ Conteúdo: zshrc night-desk autoral, contrato de propriedade intelectual e docum
 **Não autorizado para uso, clone ou redistribuição.**
 
 Autor: Conrado — UMP Potiguar
+
+---
+
+## Mapa do ecossistema
+
+Visão completa dos nove repositórios: [MAPA.md](MAPA.md) — hub central em [brasil-soberano](https://github.com/conrradojr123-lang/brasil-soberano/blob/main/MAPA.md).
